@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tania Avila | Start Real Estate | Denver Realtor</title>
+  <meta name="description" content="Work with Denver real estate agent Tania Avila of Start Real Estate to buy or sell your home in Denver, Thornton, Aurora and surrounding Colorado areas." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    :root {
+      --max-width: 1100px;
+      --spacing: 16px;
+      --radius: 8px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f7f7f7;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid #eee;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .nav-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 12px var(--spacing);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.3rem;
+      letter-spacing: 0.03em;
+    }
+
+    nav a {
+      margin-left: 15px;
+      font-size: 0.95rem;
+      text-decoration: none;
+      color: #222;
+    }
+
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 var(--spacing) 40px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid #222;
+      cursor: pointer;
+      font-size: 0.95rem;
+      text-decoration: none;
+    }
+
+    .btn-primary { background: #222; color: #fff; }
+    .btn-outline { background: transparent; color: #222; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      gap: 30px;
+      padding: 40px 0;
+      align-items: center;
+    }
+
+    .section {
+      margin-top: 30px;
+      background: #fff;
+      padding: 22px 20px;
+      border-radius: var(--radius);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: #fafafa;
+      border-radius: var(--radius);
+      border: 1px solid #eee;
+      padding: 14px;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid #ccc;
+      font-size: 0.75rem;
+      margin-bottom: 6px;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 20px;
+    }
+
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (max-width: 780px) {
+      .hero { grid-template-columns: 1fr; }
+      nav { display: none; }
+      .two-col,
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAV -->
+  <header>
+    <div class="nav-inner">
+      <div class="logo">Tania Avila | Start Real Estate</div>
+      <nav>
+        <a href="#listings">Listings</a>
+        <a href="#buyers">Buyers</a>
+        <a href="#sellers">Sellers</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <p style="text-transform:uppercase;letter-spacing:0.14em;font-size:0.75rem;color:#777;">Denver • Thornton • Aurora</p>
+        <h1>Your Colorado Realtor with Real Support.</h1>
+        <p>
+          I’m <strong>Tania Avila</strong>, a licensed Colorado real estate agent with <strong>Start Real Estate</strong>.
+          I help buyers and sellers move confidently in Denver and the north metro area.
+        </p>
+        <div style="margin:18px 0;">
+          <a href="#contact" class="btn btn-primary">Schedule a Consultation</a>
+          <a href="#buyers" class="btn btn-outline">I’m Buying</a>
+          <a href="#sellers" class="btn btn-outline">I’m Selling</a>
+        </div>
+        <p style="font-size:0.9rem;color:#555;">
+          Call/Text: <strong>303-720-9172</strong>  
+          <br />
+          Email: <strong>Tania@startrealestate.com</strong>
+        </p>
+      </div>
+
+      <div style="background:#fff;padding:18px;border-radius:8px;box-shadow:0 8px 22px rgba(0,0,0,0.06);font-size:0.9rem;">
+        <h3 style="margin-top:0;">Quick Snapshot</h3>
+        <p>Serving Denver, Thornton, Northglenn, Aurora & nearby communities.</p>
+        <ul>
+          <li>First-time buyers</li>
+          <li>Move-up & downsizing sellers</li>
+          <li>Condos, townhomes & single-family homes</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- LISTINGS -->
+    <section class="section" id="listings">
+      <h2>Featured Listings</h2>
+      <p style="color:#777;font-size:0.9rem;">Replace with your MLS links when ready.</p>
+
+      <div class="cards">
+        <div class="card">
+          <div class="pill">For Sale</div>
+          <h3>Modern Family Home in Thornton</h3>
+          <p><strong>$575,000</strong></p>
+          <p>4 beds • 3 baths • 2,100 sq ft</p>
+          <p>Bright, open-concept home with updated kitchen and fenced yard.</p>
+        </div>
+
+        <div class="card">
+          <div class="pill">Under Contract</div>
+          <h3>Starter Condo Near Denver</h3>
+          <p><strong>$310,000</strong></p>
+          <p>2 beds • 1 bath • 950 sq ft</p>
+          <p>Perfect for first-time buyers or investors.</p>
+        </div>
+
+        <div class="card">
+          <div class="pill">Just Sold</div>
+          <h3>Bungalow in Aurora</h3>
+          <p><strong>Sold for $425,000</strong></p>
+          <p>3 beds • 2 baths</p>
+          <p>Multiple offers in under a week.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUYERS -->
+    <section class="section" id="buyers">
+      <h2>For Buyers</h2>
+      <p style="color:#777;font-size:0.9rem;">Step-by-step support for your next home.</p>
+
+      <div class="two-col">
+        <div>
+          <h3>How I Help</h3>
+          <ul>
+            <li>Free consultation to review budget and needs</li>
+            <li>Lender introductions if needed</li>
+            <li>Custom home search based on your lifestyle</li>
+            <li>Guided showings with clear explanations</li>
+            <li>Strong offer writing and negotiations</li>
+            <li>Full support through inspection and closing</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Extras You’ll Love</h3>
+          <ul>
+            <li>Plain-language contract explanations</li>
+            <li>Help understanding payments & closing costs</li>
+            <li>Support for first-time buyers</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELLERS -->
+    <section class="section" id="sellers">
+      <h2>For Sellers</h2>
+      <p style="color:#777;font-size:0.9rem;">A simple, strategic plan to get your home sold.</p>
+
+      <div class="two-col">
+        <div>
+          <h3>My Selling Plan</h3>
+          <ul>
+            <li>Home prep guidance</li>
+            <li>Data-driven pricing</li>
+            <li>Professional photos & listing marketing</li>
+            <li>Online exposure on major sites</li>
+            <li>Offer, inspection & appraisal negotiation</li>
+          </ul>
+        </div>
+        <div>
+          <h3>What to Expect</h3>
+          <ul>
+            <li>Clear timeline and expectations</li>
+            <li>Regular updates</li>
+            <li>Help with buying your next home</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <h2>About Tania</h2>
+      <p style="color:#777;font-size:0.9rem;">Your trusted Colorado real estate partner.</p>
+
+      <div class="two-col">
+        <div>
+          <p>
+            I’m <strong>Tania Avila</strong>, a Colorado real estate agent with <strong>Start Real Estate</strong>.
+            I guide buyers and sellers through one of the biggest financial decisions of their lives
+            with clarity, honesty and patience.
+          </p>
+        </div>
+        <div>
+          <ul>
+            <li>Based in Denver / Thornton</li>
+            <li>First-time buyers & families</li>
+            <li>Clear communication & real support</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section" id="testimonials">
+      <h2>Client Testimonials</h2>
+      <div class="testimonials">
+        <div class="card">
+          “Tania explained everything and made our first home purchase easy.” — J & A.
+        </div>
+        <div class="card">
+          “She kept us updated and confident throughout the sale.” — M.R.
+        </div>
+        <div class="card">
+          “Patient, responsive and real. Highly recommend.” — L.T.
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <h2>Contact Tania</h2>
+      <p style="color:#777;font-size:0.9rem;">Let’s talk about your next move.</p>
+
+      <div class="contact-grid">
+        <div>
+          <p><strong>Phone:</strong> 303-720-9172</p>
+          <p><strong>Email:</strong> Tania@startrealestate.com</p>
+          <p><strong>Brokerage:</strong> Start Real Estate</p>
+          <p><strong>Area:</strong> Denver, Thornton, Aurora, North Metro</p>
+        </div>
+
+        <div>
+          <form>
+            <label>Name</label>
+            <input type="text" placeholder="Your name" />
+
+            <label>Email</label>
+            <input type="email" placeholder="you@example.com" />
+
+            <label>Buying or Selling?</label>
+            <input type="text" placeholder="Buying / Selling / Both" />
+
+            <label>Message</label>
+            <textarea placeholder="Tell me a little about your plans..."></textarea>
+
+            <button class="btn btn-primary" type="submit">Submit (sample only)</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer style="text-align:center;padding:20px 0;color:#777;font-size:0.85rem;">
+    © <span id="year"></span> Tania Avila | Start Real Estate. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
